@@ -43,7 +43,7 @@ body{
 }
 .btn{
     background-color: rgb(49, 39, 182);
-    color: rgb(31, 21, 168);
+    color: rgb(0, 0, 0);
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
@@ -94,7 +94,7 @@ table{
     width: 100%;
 }
 table, th, td{
-    border: 1px solid black;
+    border: 1px solid black;w
 }
 th, td{
     padding: 10px;
