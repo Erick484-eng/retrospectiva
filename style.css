@@ -1,0 +1,102 @@
+body{
+    text-align: center;
+    background-color: rgb(62, 85, 189);
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.div{
+    background-color: rgb(114, 62, 211);
+    border: 1px solid rgb(193, 206, 17);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px auto;
+    width: 50%;
+}
+.titulo{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.text1{
+    font-size: 25px;
+}
+.text2{
+    font-size: 20px;
+    font-style: italic;
+}
+.text3{
+    font-size: 20px;
+    text-decoration: underline;
+}
+.text4{
+    font-size: 20px;
+    text-decoration: double;
+}
+.text-css1{
+    font-size: 20px;
+}
+.text-css2{
+    font-size: 25px;
+}
+.textjs1{
+    font-size: 23px;
+}
+.btn{
+    background-color: rgb(49, 39, 182);
+    color: rgb(31, 21, 168);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+}
+.btn:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+.input1{
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 15px;
+}
+.input1:focus{
+    outline: none;
+    border-color: blue;
+}
+.input2{
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 15px;
+
+}
+.input2:focus{
+    outline: none;
+    border-color: blueviolet;
+}
+.input3{
+    width: 20px;
+    height: 20px;
+    align-items: center;
+}
+.input3:focus{
+    outline: none;
+    border-color: rgb(26, 26, 58);
+}
+.input4{
+    width: 30px;
+    height: 30px;
+    align-items: center;
+}
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+table, th, td{
+    border: 1px solid black;
+}
+th, td{
+    padding: 10px;
+    text-align: left;
+}
